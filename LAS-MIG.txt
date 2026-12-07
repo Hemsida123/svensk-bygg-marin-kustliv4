@@ -1,0 +1,20 @@
+SVENSK BYGG & MARIN – KUSTLIV
+Nytt designförslag, 7 december 2026.
+
+ÖPPNA OCH LÄGG PÅ GITHUB
+Öppna index.html för startsidan. Ladda upp HELA innehållet i denna mapp till GitHub, med alla HTML-filer, styles.css, coastal.css, script.js och assets. Behåll mappstrukturen. Använd inte bara index.html. Inget byggsteg behövs.
+
+OM INNEHÅLLET
+13 innehållssidor, en 404-sida och fem kompatibla äldre adresser. Företagets egna arbetsbilder och logotyp. Extra miljöbild från Orust har separat bildkälla. Menylänk och sektion till Adams Boat Care. Det publicerade Reco-omdömet visas med antal, datum, källa och Recos reservation om kundrelationen. Inga omdömen från Adams Boat Care används.
+
+KONTAKT
+Telefon: 070-518 73 30
+E-post: stellan@svenskbyggomarin.se
+Formuläret sammanställer en förfrågan på besökarens enhet och öppnar ett förifyllt mejl. Besökaren skickar själv från sin e-postapp och kan bifoga bilder/ritningar där. Kopieringsknapp finns som alternativ. Formuläret skickar INTE automatiskt från webbservern. För direkt sändning behövs en ansluten formulärtjänst eller backend och ett leveranstest till Stellan.
+
+INFÖR SKARP PUBLICERING
+Detta är en förhandsvisning och ska inte konkurrera med företagets nuvarande hemsida på Google. Därför innehåller den noindex och robots.txt blockerar sökmotorer.
+När versionen ska ersätta den skarpa sidan: kontrollera slutlig domän, ändra noindex till index,follow, tillåt robots.txt och ange sitemap. Uppdatera canonical, delningsbilder och strukturerad data om domänen ändras. Kontrollera alla befintliga adresser. redirect-map.csv är ett UNDERLAG för riktiga 301-omdirigeringar på webbhotellet. De medföljande äldre HTML-adresserna ger en vidarekoppling på GitHub Pages, men inte en HTTP 301.
+
+TESTAT
+Samtliga innehållssidor kontrollerade på 390 px och 1440 px, representativa sidor även på 320, 768 och 1024 px. Meny, dropdown, bildfilter, bildvisning, säsongsflikar, formulärvalidering och förifyllt mejl kontrollerade. Inga riktiga förfrågningar skickades under test. Lokala länkar, bildfiler och strukturerad data har kontrollerats.
